@@ -1,0 +1,17 @@
+Card Serial: T-06
+
+Title: Mark Inspection as Passed or Failed
+
+User Story:
+As a Fitness Inspector,
+I want to mark an inspection as passed or failed,
+So that the vehicle's fitness status can be recorded.
+
+Description:
+This feature allows the inspector to assign a final inspection result based on the vehicle's condition.
+
+Acceptance Criteria:
+1. The inspector can mark an inspection as passed.
+2. The inspector can mark an inspection as failed.
+3. The result is associated with the inspected vehicle.
+4. The selected result is saved correctly.

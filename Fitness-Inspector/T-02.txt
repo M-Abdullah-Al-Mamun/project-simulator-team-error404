@@ -1,0 +1,17 @@
+Card Serial: T-02
+
+Title: View Vehicle and Owner Details
+
+User Story:
+As a Fitness Inspector,
+I want to view vehicle and owner details,
+So that I can verify the vehicle and its ownership before inspection.
+
+Description:
+This feature allows the inspector to access vehicle information and the corresponding owner's details.
+
+Acceptance Criteria:
+1. The inspector can view vehicle registration information.
+2. The inspector can view the vehicle model and type.
+3. The inspector can view the owner's name and contact information.
+4. The displayed information is accurate and readable.

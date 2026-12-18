@@ -1,0 +1,17 @@
+Card Serial: T-07
+
+Title: Submit Inspection Results
+
+User Story:
+As a Fitness Inspector,
+I want to submit inspection results,
+So that the inspection findings are officially recorded.
+
+Description:
+This feature allows the inspector to submit completed vehicle inspection results.
+
+Acceptance Criteria:
+1. The inspector can review the inspection results before submission.
+2. The inspector can submit the completed results.
+3. The submitted results are saved in the system.
+4. The system confirms successful submission.

@@ -1,0 +1,17 @@
+Card Serial: T-09
+
+Title: View Pending Inspection Reports
+
+User Story:
+As a Fitness Inspector,
+I want to view pending inspection reports,
+So that I can identify reports that still need to be completed or submitted.
+
+Description:
+This feature allows the inspector to view inspection reports that are still pending.
+
+Acceptance Criteria:
+1. The inspector can view pending inspection reports.
+2. Each report displays relevant vehicle information.
+3. The inspector can identify the report status.
+4. Pending reports are displayed clearly.
