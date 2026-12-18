@@ -1,0 +1,17 @@
+Card Serial: T-04
+
+Title: Check Vehicle Conditions
+
+User Story:
+As a Fitness Inspector,
+I want to check vehicle conditions,
+So that I can determine whether a vehicle meets fitness requirements.
+
+Description:
+This feature allows the inspector to examine different parts and conditions of a vehicle.
+
+Acceptance Criteria:
+1. The inspector can check important vehicle components.
+2. The inspector can record the condition of each component.
+3. The inspector can identify defective or damaged parts.
+4. The inspection findings can be recorded.

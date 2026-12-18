@@ -1,0 +1,17 @@
+Card Serial: T-10
+
+Title: Generate Inspection Reports
+
+User Story:
+As a Fitness Inspector,
+I want to generate inspection reports,
+So that I can maintain and review inspection records.
+
+Description:
+This feature allows the inspector to generate reports based on vehicle inspection information.
+
+Acceptance Criteria:
+1. The inspector can generate inspection reports.
+2. Reports contain relevant vehicle and inspection details.
+3. Reports display the inspection result.
+4. The generated report can be viewed.

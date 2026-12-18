@@ -1,0 +1,17 @@
+Card Serial: T-08
+
+Title: Update Inspection Reports
+
+User Story:
+As a Fitness Inspector,
+I want to update inspection reports,
+So that incorrect or incomplete information can be corrected.
+
+Description:
+This feature allows the inspector to update inspection report information when necessary.
+
+Acceptance Criteria:
+1. The inspector can access an existing inspection report.
+2. The inspector can update permitted report information.
+3. The updated information is saved correctly.
+4. The report displays the latest information.

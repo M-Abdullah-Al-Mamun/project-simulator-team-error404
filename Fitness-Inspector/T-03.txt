@@ -1,0 +1,17 @@
+Card Serial: T-03
+
+Title: View Inspection Schedule
+
+User Story:
+As a Fitness Inspector,
+I want to view the inspection schedule,
+So that I can organize my inspection activities.
+
+Description:
+This feature allows the inspector to view the scheduled vehicle inspections.
+
+Acceptance Criteria:
+1. The inspector can view the inspection schedule.
+2. The schedule displays inspection dates and times.
+3. The inspector can identify upcoming inspections.
+4. The schedule is displayed in an organized format.

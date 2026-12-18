@@ -1,0 +1,17 @@
+Card Serial: T-01
+
+Title: View Inspection Appointments
+
+User Story:
+As a Fitness Inspector,
+I want to view inspection appointments,
+So that I can know which vehicles are scheduled for inspection.
+
+Description:
+This feature allows the Fitness Inspector to view assigned vehicle inspection appointments.
+
+Acceptance Criteria:
+1. The inspector can view assigned inspection appointments.
+2. Each appointment displays vehicle information.
+3. Each appointment displays the scheduled date and time.
+4. The inspector can identify pending appointments.
