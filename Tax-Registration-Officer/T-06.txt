@@ -1,0 +1,17 @@
+Card Serial: T-06
+
+Title: View Tax Status and Payment History
+
+User Story:
+As a Tax and Registration Officer,
+I want to view tax status and payment history,
+So that I can identify paid and unpaid taxes.
+
+Description:
+This feature allows the officer to view vehicle tax information, outstanding dues and previous payment records.
+
+Acceptance Criteria:
+1. The officer can view the current tax status of a vehicle.
+2. Previous tax payment records are displayed.
+3. Paid and unpaid tax information is clearly identified.
+4. The officer can review outstanding tax amounts.

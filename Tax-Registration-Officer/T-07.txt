@@ -1,0 +1,17 @@
+Card Serial: T-07
+
+Title: View Vehicles with Overdue Tax
+
+User Story:
+As a Tax and Registration Officer,
+I want to view vehicles with overdue tax,
+So that I can follow up with unpaid owners.
+
+Description:
+This feature allows the officer to identify vehicles that have outstanding or overdue tax payments.
+
+Acceptance Criteria:
+1. The officer can view a list of vehicles with overdue tax.
+2. Vehicle registration numbers are displayed.
+3. Outstanding tax amounts are displayed.
+4. The officer can identify vehicles with unpaid tax.

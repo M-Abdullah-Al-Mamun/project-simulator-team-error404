@@ -1,0 +1,17 @@
+Card Serial: T-01
+
+Title: Review Registration Applications
+
+User Story:
+As a Tax and Registration Officer,
+I want to review vehicle registration applications,
+So that I can verify vehicle and owner details.
+
+Description:
+This feature allows the officer to review submitted vehicle registration applications and check the provided information and documents.
+
+Acceptance Criteria:
+1. The officer can view submitted registration applications.
+2. Vehicle and owner details are displayed.
+3. Supporting documents can be reviewed.
+4. The officer can identify incomplete applications.

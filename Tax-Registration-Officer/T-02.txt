@@ -1,0 +1,17 @@
+Card Serial: T-02
+
+Title: Approve or Reject Registration Applications
+
+User Story:
+As a Tax and Registration Officer,
+I want to approve or reject registration applications,
+So that I can accept valid applications and stop invalid ones.
+
+Description:
+This feature allows the officer to approve valid registration applications or reject applications that do not meet registration requirements.
+
+Acceptance Criteria:
+1. The officer can approve a valid application.
+2. The officer can reject an invalid application.
+3. A rejection reason can be recorded.
+4. The application status is updated accordingly.

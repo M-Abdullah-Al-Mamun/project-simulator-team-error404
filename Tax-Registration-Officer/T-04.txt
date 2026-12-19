@@ -1,0 +1,17 @@
+Card Serial: T-04
+
+Title: Calculate Vehicle Tax
+
+User Story:
+As a Tax and Registration Officer,
+I want to calculate vehicle tax,
+So that the correct tax is charged.
+
+Description:
+This feature allows the officer to calculate the applicable vehicle tax based on the required vehicle information and tax rules.
+
+Acceptance Criteria:
+1. The officer can access vehicle information for tax calculation.
+2. The system calculates the applicable tax amount.
+3. The calculated amount is displayed clearly.
+4. The officer can review the tax amount before recording payment.

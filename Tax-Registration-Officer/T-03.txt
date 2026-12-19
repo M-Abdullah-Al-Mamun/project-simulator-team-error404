@@ -1,0 +1,17 @@
+Card Serial: T-03
+
+Title: Issue Vehicle Registration Number
+
+User Story:
+As a Tax and Registration Officer,
+I want to issue a registration number,
+So that the owner gets an official vehicle registration.
+
+Description:
+This feature allows the officer to generate and assign an official registration number to an approved vehicle.
+
+Acceptance Criteria:
+1. The officer can issue a registration number for an approved application.
+2. Each registration number is unique.
+3. The registration number is saved in the system.
+4. The assigned registration number is associated with the correct vehicle.

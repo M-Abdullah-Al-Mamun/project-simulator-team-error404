@@ -1,0 +1,17 @@
+Card Serial: T-05
+
+Title: Record Vehicle Tax Payment
+
+User Story:
+As a Tax and Registration Officer,
+I want to record a tax payment,
+So that payments are properly tracked.
+
+Description:
+This feature allows the officer to record vehicle tax payments and maintain payment information in the system.
+
+Acceptance Criteria:
+1. The officer can record a vehicle tax payment.
+2. Payment amount and date are saved.
+3. Payment details are associated with the correct vehicle.
+4. The tax payment status is updated to Paid after successful recording.

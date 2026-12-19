@@ -1,0 +1,17 @@
+Card Serial: T-10
+
+Title: Search Vehicle by Registration Number
+
+User Story:
+As a Tax and Registration Officer,
+I want to search a vehicle by registration number,
+So that I can quickly find vehicle information.
+
+Description:
+This feature allows the officer to search for a vehicle using its registration number and access the related registration and tax information.
+
+Acceptance Criteria:
+1. The officer can enter a vehicle registration number.
+2. The system searches for the matching vehicle.
+3. Matching vehicle and tax details are displayed.
+4. The system displays an appropriate message when no vehicle is found.

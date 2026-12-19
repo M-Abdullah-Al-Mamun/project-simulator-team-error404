@@ -1,0 +1,17 @@
+Card Serial: T-08
+
+Title: Update Registration and Tax Records
+
+User Story:
+As a Tax and Registration Officer,
+I want to update registration and tax records,
+So that vehicle records stay accurate.
+
+Description:
+This feature allows the officer to update permitted vehicle registration and tax information when corrections or changes are required.
+
+Acceptance Criteria:
+1. The officer can access existing registration and tax records.
+2. The officer can update permitted information.
+3. Updated information is validated and saved.
+4. The latest information is displayed in the system.
