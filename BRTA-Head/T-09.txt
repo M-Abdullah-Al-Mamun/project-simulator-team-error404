@@ -1,0 +1,22 @@
+Card Serial: T-09
+
+Title: Filter Administrative Reports
+
+
+User Story:
+As a BRTA Head,
+
+I want to filter administrative reports using different criteria,
+
+So that I can find specific information and analyze BRTA activities efficiently.
+
+
+Description:
+This feature allows the BRTA Head to filter administrative reports based on relevant criteria such as date range, report category, vehicle registration status, and payment status.
+
+
+Acceptance Criteria:
+1. The BRTA Head can filter reports by date range.
+2. Reports can be filtered by relevant administrative categories.
+3. The applied filters display matching records.
+4. The BRTA Head can clear filters to view the complete report data.
