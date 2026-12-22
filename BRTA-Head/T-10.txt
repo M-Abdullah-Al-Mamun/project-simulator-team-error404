@@ -1,0 +1,22 @@
+Card Serial: T-10
+
+Title: Track Changes in Vehicle Registration
+
+
+User Story:
+As a BRTA Head,
+
+I want to track changes made to vehicle registration records,
+
+So that I can monitor updates and maintain transparency in vehicle registration activities.
+
+
+Description:
+This feature allows the BRTA Head to track changes made to vehicle registration information, review updated records, and monitor the history of registration modifications.
+
+
+Acceptance Criteria:
+1. The BRTA Head can view changes made to vehicle registration records.
+2. Updated registration information is displayed correctly.
+3. The date and details of each change are available.
+4. Previous and updated registration information can be reviewed.
