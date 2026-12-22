@@ -1,0 +1,22 @@
+Card Serial: T-08
+
+Title: Generate Monthly Reports
+
+
+User Story:
+As a BRTA Head,
+
+I want to generate monthly reports of BRTA activities,
+
+So that I can review monthly performance and monitor administrative operations.
+
+
+Description:
+This feature allows the BRTA Head to generate monthly reports containing relevant information about vehicle registration, tax payments, fitness validity, modification applications, and inspection activities.
+
+
+Acceptance Criteria:
+1. The BRTA Head can select a specific month and year for reporting.
+2. Monthly reports can be generated for available BRTA activities.
+3. Reports display relevant activity summaries and records.
+4. The generated reports present accurate information for the selected period.
