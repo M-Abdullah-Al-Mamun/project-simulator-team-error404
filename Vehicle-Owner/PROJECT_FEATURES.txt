@@ -1,0 +1,39 @@
+1. Add Vehicle Details
+
+As a Vehicle Owner, I want to add my vehicle details so that I can apply for any of the services of BRTA.
+
+2. Book a Fitness Inspection Slot
+
+As a Vehicle Owner, I want to book a fitness inspection slot so that I can take my vehicle for inspection on time.
+
+3. Apply for Vehicle Modification
+
+As a Vehicle Owner, I want to apply for a vehicle modification so that my proposed changes can be reviewed and approved by BRTA.
+
+4. View Vehicle Tax Status
+
+As a Vehicle Owner, I want to view my vehicle tax status so that I can update or track my tax payment.
+
+5. View Inspection Report
+
+As a Vehicle Owner, I want to view my inspection report so that I can understand the inspection outcome.
+
+6. View Vehicle Registration Details
+
+As a Vehicle Owner, I want to view my vehicle registration details so that I can check my vehicle registration information whenever needed.
+
+7. Pay Vehicle Tax Online
+
+As a Vehicle Owner, I want to pay my vehicle tax online so that I can complete my tax payment without visiting the BRTA office.
+
+8. Download Vehicle Documents
+
+As a Vehicle Owner, I want to download my vehicle documents so that I can keep digital copies of my important vehicle documents.
+
+9. Track Service Applications
+
+As a Vehicle Owner, I want to track my service applications so that I can know the current status of my submitted BRTA applications.
+
+10. Receive reminders for tax and fitness expiry
+
+As a Vehicle Owner, I want to renew my tax and fitness documents before they expire so that I can renew my tax and fitness documents before they expire
