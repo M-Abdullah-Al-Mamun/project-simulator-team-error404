@@ -1,0 +1,22 @@
+Card Serial: T-03
+
+Title: Monitor Tax Payment Status
+
+
+User Story:
+As a BRTA Head,
+
+I want to monitor vehicle tax payments and payment records,
+
+So that I can identify unpaid taxes and track vehicle payment status.
+
+
+Description:
+This feature allows the BRTA Head to monitor vehicle tax payment information, identify unpaid taxes, and review payment records.
+
+
+Acceptance Criteria:
+1. The BRTA Head can view vehicle tax payment records.
+2. Unpaid taxes can be identified easily.
+3. Each vehicle displays its current tax payment status.
+4. Payment history and tax dues are displayed correctly.

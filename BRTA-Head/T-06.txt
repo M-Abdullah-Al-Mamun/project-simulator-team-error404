@@ -1,0 +1,22 @@
+Card Serial: T-06
+
+Title: Monitor Vehicle Inspection Activities
+
+
+User Story:
+As a BRTA Head,
+
+I want to monitor vehicle inspection activities and their results,
+
+So that I can oversee inspection operations and track inspection progress.
+
+
+Description:
+This feature allows the BRTA Head to monitor vehicle inspection activities, review inspection records, and track the progress and results of vehicle inspections.
+
+
+Acceptance Criteria:
+1. The BRTA Head can view vehicle inspection records.
+2. Inspection dates and details are displayed correctly.
+3. The inspection status of each vehicle is visible.
+4. Inspection results can be reviewed by the BRTA Head.

@@ -1,0 +1,22 @@
+Card Serial: T-04
+
+Title: Monitor Fitness Validity
+
+
+User Story:
+As a BRTA Head,
+
+I want to monitor vehicle fitness certificates and their validity,
+
+So that I can identify vehicles with valid or expired fitness certificates.
+
+
+Description:
+This feature allows the BRTA Head to monitor vehicle fitness inspection records, check certificate validity, and identify vehicles with expired fitness certificates.
+
+
+Acceptance Criteria:
+1. The BRTA Head can view vehicle fitness status and validity information.
+2. Each vehicle displays its current fitness certificate status.
+3. Expired fitness certificates can be identified easily.
+4. Vehicle fitness inspection results are displayed correctly.
