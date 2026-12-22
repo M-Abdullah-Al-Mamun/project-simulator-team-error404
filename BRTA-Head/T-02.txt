@@ -1,0 +1,21 @@
+Card Serial: T-02
+
+Title: Monitor Vehicle Registration
+
+
+User Story:
+As a BRTA Head,
+
+I want to monitor registered vehicles and their registration status,
+
+So that I can track vehicle registration records and know their current registration status.
+
+
+Description:
+This feature allows the BRTA Head to monitor registered vehicles and view their current registration information and status.
+
+
+Acceptance Criteria:
+1. The BRTA Head can view vehicle registration records.
+2. Each vehicle displays its current registration status.
+3. Vehicle registration information and status are displayed correctly.

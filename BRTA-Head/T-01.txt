@@ -1,0 +1,18 @@
+Card Serial: T-01
+
+Title: Register and Log In to the Admin Dashboard
+
+
+User Story:
+As a BRTA Head,
+I want to register and log in to the system to access the admin dashboard,
+So that I can securely access and monitor all BRTA activities.
+
+
+Description:
+This feature allows the BRTA Head to register and securely log in to the system to access the administrative dashboard.
+
+
+Acceptance Criteria:
+1. Required registration information must be validated.
+2. The user must log in with valid credentials before accessing the admin dashboard.

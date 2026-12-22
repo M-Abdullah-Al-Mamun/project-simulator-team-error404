@@ -1,0 +1,22 @@
+Card Serial: T-07
+
+Title: Search and Review Vehicle History
+
+
+User Story:
+As a BRTA Head,
+
+I want to search for vehicles and review their historical records,
+
+So that I can access previous vehicle information and track their history.
+
+
+Description:
+This feature allows the BRTA Head to search for vehicles and review their historical information, including registration details, tax payment records, fitness status, and other available vehicle records.
+
+
+Acceptance Criteria:
+1. The BRTA Head can search for a vehicle using its registration number.
+2. Relevant vehicle records are displayed in the search results.
+3. Previous registration and payment information can be reviewed.
+4. Available vehicle history is displayed accurately.
