@@ -1,0 +1,22 @@
+Card Serial: T-05
+
+Title: Monitor Vehicle Modification Applications
+
+
+User Story:
+As a BRTA Head,
+
+I want to monitor vehicle modification applications and their current status,
+
+So that I can track submitted and pending vehicle modification applications.
+
+
+Description:
+This feature allows the BRTA Head to monitor vehicle modification applications, review application details, and track their current processing status.
+
+
+Acceptance Criteria:
+1. The BRTA Head can view submitted vehicle modification applications.
+2. Each application displays its reference number.
+3. The current status of each application is displayed correctly.
+4. Submitted and pending modification applications can be identified easily.
